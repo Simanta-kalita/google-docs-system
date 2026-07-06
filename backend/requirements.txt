@@ -1,0 +1,7 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+websockets==12.0
+redis==5.0.1
+pydantic-settings==2.0.3
+pycrdt
+# pycrdt==0.12.23

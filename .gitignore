@@ -1,0 +1,19 @@
+# Node dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Python dependencies
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+backend/venv/
+backend/.venv/
+
+# Environment variables (Never commit passwords/keys!)
+.env
+backend/.env
+frontend/.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
